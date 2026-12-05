@@ -1,0 +1,5 @@
+# Cloudflare Pages redirects (port of vercel.json "rewrites")
+# 200 = rewrite: the URL stays "/" but the homepage content is served.
+# Target is extensionless on purpose: Pages 308-redirects "/x.html" to "/x",
+# so rewriting to "/homepage.html" would bounce "/" to "/homepage".
+/  /homepage  200

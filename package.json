@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.html",
   "scripts": {
-    "test": "npx playwright test"
+    "test": "npx playwright test",
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && npx wrangler pages dev dist --port 8788",
+    "deploy": "npm run build && npx wrangler pages deploy dist --project-name crusthylia"
   },
   "repository": {
     "type": "git",

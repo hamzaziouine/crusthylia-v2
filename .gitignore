@@ -5,3 +5,7 @@ playwright-report/
 .claude/
 docs/
 *.log
+# Cloudflare Pages build output + local secrets for `wrangler pages dev`
+dist/
+.dev.vars
+.wrangler/

@@ -241,6 +241,7 @@
 <label for="res-infos" class="font-label text-xs font-bold uppercase tracking-widest text-outline">Informations complémentaires</label>
 <textarea id="res-infos" name="infos" class="bg-transparent border-0 border-b border-outline-variant/40 py-3 px-0 focus:ring-0 focus:border-secondary transition-all outline-none resize-none" placeholder="Allergies, occasion spéciale, préférences de placement sur la terrasse..." rows="3"></textarea>
 </div>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"/>
 <div class="md:col-span-2 pt-6">
 <button class="w-full bg-secondary text-on-secondary px-8 py-5 rounded-xl font-bold flex items-center justify-center gap-3 hover:shadow-lg transition-all active:scale-[0.99] ambient-shadow" type="submit">
 <span class="material-symbols-outlined" data-weight="fill">chat</span>
@@ -334,9 +335,16 @@ document.getElementById('reservation-form').addEventListener('submit', function(
   const fd = new FormData(this);
   const parts = [];
   this.querySelectorAll('input, select, textarea').forEach(el => {
-    if (el.value && el.name) parts.push(`${el.labels?.[0]?.textContent?.trim() || el.name}: ${el.value}`);
+    if (el.value && el.name && el.name !== 'website') parts.push(`${el.labels?.[0]?.textContent?.trim() || el.name}: ${el.value}`);
   });
   const text = encodeURIComponent(`Réservation Crusthy'lia\n\n${parts.join('\n')}`);
+  // Email copy to the bakery inbox; keepalive lets it finish while WhatsApp opens.
+  fetch('/api/send', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ form: 'reservation', ...Object.fromEntries(fd) }),
+    keepalive: true,
+  }).catch(() => {});
   window.open(`https://wa.me/212764745159?text=${text}`, '_blank');
 });
 </script>
