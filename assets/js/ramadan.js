@@ -3,9 +3,11 @@
 (() => {
   'use strict';
 
-  // ESTIMATED first and last day of Ramadan 2027 (1448 AH). Confirm and adjust as soon
-  // as the moon sighting is announced; the date picker only accepts this range.
-  const RAMADAN_2027 = { start: '2027-02-08', end: '2027-03-09' };
+  // Ramadan 2027 (1448 AH) booking window. Astronomical forecasts (IAC, Saudi Hijri calendar,
+  // NRIAG, checked 2026-12-05): new moon 2027-02-06 03:56 UTC, first fast Mon 2027-02-08.
+  // Eid al-Fitr is forecast for 9 or 10 March, so the last possible ftour is 2027-03-10.
+  // Morocco confirms by moon sighting on 29 Sha'ban: adjust here if it differs, then bump ?v= in ramadan.html.
+  const RAMADAN_2027 = { start: '2027-02-08', end: '2027-03-10' };
 
   const WA_NUMBER = '212764745159';
   const MAX_GUESTS = 12;
