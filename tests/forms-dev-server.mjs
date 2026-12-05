@@ -3,7 +3,7 @@
 // route is mocked here so no extra email is sent; real sends are tested with curl.
 import { chromium } from '@playwright/test';
 
-const BASE = 'http://127.0.0.1:8788';
+const BASE = process.env.BASE_URL || 'http://127.0.0.1:8788';
 const results = [];
 const browser = await chromium.launch();
 

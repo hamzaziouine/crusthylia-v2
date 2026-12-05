@@ -3,16 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Crusthy'lia | Brunch, café &amp; boulangerie à Marrakech</title>
+  <meta name="description" content="Guides et actualités de Crusthy'lia : brunch à Marrakech, boulangerie artisanale, café et pâtisserie à Targa."/>
+  <link rel="canonical" href="https://crusthylia.com/blog/"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="Crusthy'lia"/>
+  <meta property="og:locale" content="fr_MA"/>
+  <meta property="og:url" content="https://crusthylia.com/blog/"/>
+  <meta property="og:title" content="Blog Crusthy'lia | Brunch, café &amp; boulangerie à Marrakech"/>
+  <meta property="og:description" content="Guides et actualités de Crusthy'lia : brunch à Marrakech, boulangerie artisanale, café et pâtisserie à Targa."/>
+  <meta property="og:image" content="https://crusthylia.com/assets/images/og-crusthylia.jpg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="Enseigne de Crusthy'lia, boulangerie, pâtisserie et café à Targa, Marrakech"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Blog Crusthy'lia | Brunch, café &amp; boulangerie à Marrakech"/>
+  <meta name="twitter:description" content="Guides et actualités de Crusthy'lia : brunch à Marrakech, boulangerie artisanale, café et pâtisserie à Targa."/>
+  <meta name="twitter:image" content="https://crusthylia.com/assets/images/og-crusthylia.jpg"/>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <title>Blog &amp; Actualités — Crusthy'lia | Boulangerie Marrakech</title>
-  <meta name="description" content="Articles, guides et actualités de Crusthy'lia : brunch, boulangerie artisanale, café, pâtisserie marocaine, livraison à Marrakech.">
-  <link rel="canonical" href="https://crusthylia.com/blog/">
-  <meta property="og:title" content="Blog &amp; Actualités — Crusthy'lia | Boulangerie Marrakech">
-  <meta property="og:description" content="Articles, guides et actualités de Crusthy'lia : brunch, boulangerie artisanale, café, pâtisserie marocaine, livraison à Marrakech.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Crusthy'lia">
-  <meta property="og:locale" content="fr_MA">
-  <meta property="og:image" content="https://lh3.googleusercontent.com/aida-public/AB6AXuBuvzhM4Xuz1WRsfZvdPk6gfPOvaRxDDevmtrP8-GnaYOiaKp3vz6fpu4sfwsp06ETAsHIdI4pf1rDyLbyBSoo1pMcYA8nJrWae59cIkYsDiQ38r3s34ShBL_vl3gCQjf1tif_jhXSRsWxWIluyn9-1XMQfkqT_Ai0IZUq4H-W1I_ESGCXgb7Az-_MmL6ygZMWzSNeRQWy_fuGU5ba0WOr9yrv45hADRtZoToSTeWjE6Mve2ZhAL8VGB3eOh4oEbq_HKd3sIEsnMamw">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <meta name="theme-color" content="#9c1d50">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script>
@@ -60,14 +70,31 @@
     .whatsapp-float svg { width:28px; height:28px; fill:#fff; }
   </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","@id":"https://crusthylia.com/#restaurant","name":"Crusthy'lia","alternateName":"Crusthylia","description":"Boulangerie artisanale, pâtisserie, café et restaurant à Targa, Marrakech.","url":"https://crusthylia.com","telephone":"+212764745159","address":{"@type":"PostalAddress","streetAddress":"890 Lotissement Nakhil 2","addressLocality":"Targa, Marrakech","postalCode":"40000","addressCountry":"MA"},"servesCuisine":["Française","Marocaine","Boulangerie","Pâtisserie"],"priceRange":"$$","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"07:30","closes":"00:00"},"sameAs":["https://www.instagram.com/crusthylia/"]}
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://crusthylia.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://crusthylia.com/blog/"
+    }
+  ]
+}
 </script>
 </head>
 <body class="bg-background font-body text-on-background selection:bg-secondary/20">
 
   <!-- Page Loader -->
   <div class="page-loader" id="page-loader" aria-hidden="true">
-    <img src="/assets/images/logo-crusthylia.png" alt="Crusthy'lia" style="height:52px; object-fit:contain;">
+    <img src="/assets/images/logo-crusthylia.webp" alt="Crusthy'lia" width="367" height="226" style="width:auto; height:52px; object-fit:contain;">
     <p style="font-family:'Manrope',sans-serif; font-size:0.8rem; letter-spacing:0.18em; color:#8a7580; text-transform:uppercase;" data-i18n="loader_slogan">Le rendez-vous des gourmands</p>
     <div class="loader-spinner"></div>
   </div>
@@ -76,18 +103,19 @@
   <nav class="fixed top-0 w-full z-50 bg-[#ffffff]/85 backdrop-blur-md border-b border-outline-variant/20" id="site-nav" role="navigation" aria-label="Navigation principale">
     <div class="flex justify-between items-center w-full px-6 md:px-10 py-4 max-w-7xl mx-auto">
       <a href="/" class="flex items-center gap-2" aria-label="Crusthy'lia — Accueil">
-        <img src="/assets/images/logo-crusthylia.png" alt="Crusthy'lia" style="height:36px; object-fit:contain;">
+        <img src="/assets/images/logo-crusthylia.webp" alt="Crusthy'lia" width="367" height="226" style="width:auto; height:36px; object-fit:contain;">
       </a>
       <ul class="hidden md:flex items-center gap-8 list-none m-0 p-0" role="list">
-        <li><a href="/menu.html" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_menu">Menu</a></li>
-        <li><a href="/brunch.html" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_brunch">Brunch</a></li>
-        <li><a href="/about.html" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_about">Notre Histoire</a></li>
+        <li><a href="/menu" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_menu">Menu</a></li>
+        <li><a href="/brunch" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_brunch">Brunch</a></li>
+        <li><a href="/about" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_about">Notre Histoire</a></li>
         <li><a href="/blog/" class="text-sm font-label font-bold text-secondary border-b-2 border-secondary pb-0.5" aria-current="page" data-i18n="nav_blog">Blog</a></li>
-        <li><a href="/evenements.html" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_events">Événements</a></li>
-        <li><a href="/contact.html" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_contact">Contact</a></li>
+        <li><a href="/evenements" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_events">Événements</a></li>
+        <li><a href="/ramadan" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_ramadan">Ramadan</a></li>
+        <li><a href="/contact" class="text-sm font-label font-medium text-on-surface hover:text-secondary transition-colors" data-i18n="nav_contact">Contact</a></li>
       </ul>
       <div class="flex items-center gap-4">
-        <a href="/reservation.html" class="hidden md:inline-flex items-center gap-2 bg-secondary text-on-secondary px-5 py-2.5 rounded-lg text-sm font-label font-bold hover:opacity-90 active:scale-95 transition-all" data-i18n="nav_reserve">Réserver</a>
+        <a href="/reservation" class="hidden md:inline-flex items-center gap-2 bg-secondary text-on-secondary px-5 py-2.5 rounded-lg text-sm font-label font-bold hover:opacity-90 active:scale-95 transition-all" data-i18n="nav_reserve">Réserver</a>
         <button class="md:hidden flex flex-col gap-1.5 p-1" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
           <span class="w-6 h-0.5 bg-primary block transition-all"></span>
           <span class="w-6 h-0.5 bg-primary block transition-all"></span>
@@ -97,13 +125,14 @@
     </div>
     <!-- Mobile Menu -->
     <div class="md:hidden hidden bg-[#ffffff] border-t border-outline-variant/20 px-6 py-6 flex flex-col gap-4" id="mobile-menu">
-      <a href="/menu.html" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_menu">Menu</a>
-      <a href="/brunch.html" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_brunch">Brunch</a>
-      <a href="/about.html" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_about">Notre Histoire</a>
+      <a href="/menu" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_menu">Menu</a>
+      <a href="/brunch" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_brunch">Brunch</a>
+      <a href="/about" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_about">Notre Histoire</a>
       <a href="/blog/" class="text-base font-label font-bold text-secondary py-2" data-i18n="nav_blog">Blog</a>
-      <a href="/evenements.html" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_events">Événements</a>
-      <a href="/contact.html" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_contact">Contact</a>
-      <a href="/reservation.html" class="mt-2 bg-secondary text-on-secondary px-5 py-3 rounded-lg text-center font-label font-bold" data-i18n="nav_reserve">Réserver</a>
+      <a href="/evenements" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_events">Événements</a>
+      <a href="/ramadan" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_ramadan">Ramadan</a>
+      <a href="/contact" class="text-base font-label font-medium text-on-surface py-2" data-i18n="nav_contact">Contact</a>
+      <a href="/reservation" class="mt-2 bg-secondary text-on-secondary px-5 py-3 rounded-lg text-center font-label font-bold" data-i18n="nav_reserve">Réserver</a>
     </div>
   </nav>
 
@@ -112,12 +141,7 @@
     <!-- ── HERO ── -->
     <section class="relative h-[600px] min-h-[480px] flex items-center justify-center overflow-hidden">
       <div class="absolute inset-0 z-0">
-        <img
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpoVpWSHKV3Yy4FZstit1Yw-Oj_DhMAeDIXI7tidavIwG1tqruiHre4Cqf7Ta5gH4OBNkFuuv4GRpJDk3KfnJaD5tKxNiiE6cy5rsTgOhqGjF0OHNK-cirkTR0eLStXxvqpH79vs0A9o9GJLIG2kVjIT2X54MKNB5VDJyRfumVWABO1YdKcPibHSX8VVtERM2b8MUP89GhQS7W9b12Nh-_Bn9Rh98yuo7daKfKcr0KQRhCgf1PA6q51gK_4FO1NUQqKfIt2vUS-I1e"
-          alt="Pains artisanaux au levain dans la boulangerie Crusthy'lia à Marrakech"
-          class="w-full h-full object-cover"
-          loading="eager"
-        >
+        <img src="/assets/images/photos/pains-hero.webp" alt="Baguettes et pains artisanaux sur les étagères en bois de la boulangerie Crusthy'lia à Targa" class="w-full h-full object-cover" width="1600" height="900" fetchpriority="high" decoding="async"/>
         <div class="absolute inset-0 bg-primary/50"></div>
       </div>
       <div class="relative z-10 text-center px-6 max-w-3xl reveal" data-reveal>
@@ -133,12 +157,7 @@
     <section class="max-w-7xl mx-auto px-6 md:px-10 -mt-20 relative z-20 reveal" data-reveal>
       <article class="featured-card bg-surface-container-lowest rounded-2xl overflow-hidden flex flex-col md:flex-row shadow-[0_12px_48px_rgba(31,27,15,0.10)]">
         <div class="featured-img md:w-3/5 h-64 md:h-auto overflow-hidden">
-          <img
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTRRNgEFYw0hk0e32-5dZXMf51AuJI8lWLGUTISE45cGxZHU_QvxNkeqNrdJl7Q3V1cWNAhQCIi3OhNOzoZ4pBCWfGsKE21BWKoZW01u_uK-b-oKzZa7R00fk2WwzswVRehrEZ4QwxIQGjzHV7LSjzosQF4RzOxJl3fDBGiQF4kDu-YcdKUECvcMK2JcMApQ0CDqlUNlWiJp9f7ygzol52XYM-RHe4hQyXeBQN_hkHMGkzjZDoY3HUUBQiFINZSjLCYIEF_Ug40XGy"
-            alt="Table de brunch garnie de viennoiseries artisanales, jus frais et café chez Crusthy'lia"
-            class="w-full h-full object-cover"
-            loading="eager"
-          >
+          <img src="/assets/images/photos/table-brunch.webp" alt="Table garnie chez Crusthy'lia : croissant, msemen, briouates, jus frais et café crème" class="w-full h-full object-cover" width="933" height="1400" loading="lazy" decoding="async"/>
         </div>
         <div class="md:w-2/5 p-8 md:p-12 flex flex-col justify-center">
           <div class="flex items-center gap-3 mb-5">
@@ -151,7 +170,7 @@
           <p class="text-on-surface-variant font-body mb-8 leading-relaxed" data-i18n="featured_excerpt">
             Découvrez notre sélection exclusive des adresses incontournables pour un brunch mémorable dans la ville rouge, du traditionnel au plus contemporain.
           </p>
-          <a href="/blog/meilleurs-brunchs-marrakech-2026.html" class="inline-flex items-center text-secondary font-bold font-body group" data-i18n="read_article">
+          <a href="/blog/meilleurs-brunchs-marrakech-2026" class="inline-flex items-center text-secondary font-bold font-body group" data-i18n="read_article">
             Lire l'article
             <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform text-[20px]">arrow_forward</span>
           </a>
@@ -167,12 +186,7 @@
         <!-- Card 1: Meilleurs Brunchs -->
         <article class="blog-card group reveal" data-reveal>
           <div class="blog-card-img aspect-[4/3] rounded-xl mb-5 bg-surface-container-high">
-            <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTRRNgEFYw0hk0e32-5dZXMf51AuJI8lWLGUTISE45cGxZHU_QvxNkeqNrdJl7Q3V1cWNAhQCIi3OhNOzoZ4pBCWfGsKE21BWKoZW01u_uK-b-oKzZa7R00fk2WwzswVRehrEZ4QwxIQGjzHV7LSjzosQF4RzOxJl3fDBGiQF4kDu-YcdKUECvcMK2JcMApQ0CDqlUNlWiJp9f7ygzol52XYM-RHe4hQyXeBQN_hkHMGkzjZDoY3HUUBQiFINZSjLCYIEF_Ug40XGy"
-              alt="Table de brunch méditerranéen avec viennoiseries et jus frais"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            >
+            <img src="/assets/images/photos/plateau-viennoiseries-cafe.webp" alt="Plateau de viennoiseries, café crème, thé et jus d'orange pressé chez Crusthy'lia" class="w-full h-full object-cover" width="1000" height="1000" loading="lazy" decoding="async"/>
           </div>
           <div class="flex items-center gap-3 mb-3">
             <span class="text-xs font-bold font-label text-secondary uppercase tracking-widest" data-i18n="cat_brunch">Brunch</span>
@@ -184,237 +198,12 @@
           <p class="text-on-surface-variant font-body text-sm mb-4 line-clamp-2" data-i18n="card1_excerpt">
             Découvrez notre sélection exclusive des adresses incontournables pour un brunch mémorable dans la ville rouge.
           </p>
-          <a href="/blog/meilleurs-brunchs-marrakech-2026.html" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
+          <a href="/blog/meilleurs-brunchs-marrakech-2026" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
             Lire l'article <span class="material-symbols-outlined text-[18px] group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
           </a>
         </article>
 
-        <!-- Card 2: Petit Déjeuner Targa -->
-        <article class="blog-card group reveal" data-reveal>
-          <div class="blog-card-img aspect-[4/3] rounded-xl mb-5 bg-surface-container-high">
-            <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbaIq0Egnz1XnE7DUbn_sD3a08B2CcDDa45aLrpI1GEZ7U-siwlW-MXJ1Ugf3JYhYWrxxwxjxVUqjUAU2JE8CbqvjGALg8jt2x7M6nHbYwK04W5PbadTNSo835Q31khWG57oNTIR3FFNfxgAFRz4PFr09fPTSSOxDtPdSe_WQkzCCIfWlDJGa0NYG4wmbaF9drWzhvHLGa5dUNZI7RT6lVg0Ezr_70iDLkEaDZhlE7Merupub6qhPbSM3tvLIjV0awDf65D8Lp-uB_"
-              alt="Petit déjeuner marocain traditionnel dans un patio ensoleillé à Targa"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            >
-          </div>
-          <div class="flex items-center gap-3 mb-3">
-            <span class="text-xs font-bold font-label text-secondary uppercase tracking-widest" data-i18n="cat_petit_dej">Petit Déjeuner</span>
-            <span class="text-xs text-on-surface-variant font-body" data-i18n="read_time_5">5 min de lecture</span>
-          </div>
-          <h3 class="text-xl font-headline text-primary mb-3 leading-snug group-hover:text-secondary transition-colors italic" data-i18n="card2_title">
-            Petit Déjeuner à Targa — Guide Complet 2026
-          </h3>
-          <p class="text-on-surface-variant font-body text-sm mb-4 line-clamp-2" data-i18n="card2_excerpt">
-            Le quartier de Targa s'anime dès l'aube. Voici les secrets pour bien commencer votre journée.
-          </p>
-          <a href="/blog/petit-dejeuner-targa-guide-complet.html" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
-            Lire l'article <span class="material-symbols-outlined text-[18px] group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
-          </a>
-        </article>
-
-        <!-- Card 3: Boulangerie Artisanale -->
-        <article class="blog-card group reveal" data-reveal>
-          <div class="blog-card-img aspect-[4/3] rounded-xl mb-5 bg-surface-container-high">
-            <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnO0igbC-eIVF0PSqCJJq1BeJxtbtMpH_Cp8CDFuptfDEdMGPtPS95BA-282b6EfO7VrgEAutj7GdbSeJPcePGOoaDDGHiDOLJ_dQHMreIvVRPRJoU0dD5UHAKLjKyzV_qZPeo9W0MnFLCSIkEAXKa6I2IIxtXYHCZMH9MBepVi5ogz4mtATj8ZoVzFRf8Ol54WPFAHndiBFWb_rASrs4gYR6Trhux_ho58JPjtUATV3ViBAXf3J7g8o4kux3QgSHD9TgnF69s2ewD"
-              alt="Mains de boulanger pétrissant la pâte au levain naturel"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            >
-          </div>
-          <div class="flex items-center gap-3 mb-3">
-            <span class="text-xs font-bold font-label text-secondary uppercase tracking-widest" data-i18n="cat_boulangerie">Boulangerie</span>
-            <span class="text-xs text-on-surface-variant font-body" data-i18n="read_time_5">5 min de lecture</span>
-          </div>
-          <h3 class="text-xl font-headline text-primary mb-3 leading-snug group-hover:text-secondary transition-colors italic" data-i18n="card3_title">
-            Boulangerie Artisanale vs Industrielle
-          </h3>
-          <p class="text-on-surface-variant font-body text-sm mb-4 line-clamp-2" data-i18n="card3_excerpt">
-            Pourquoi le temps et le levain naturel font toute la différence pour votre santé et vos papilles.
-          </p>
-          <a href="/blog/boulangerie-artisanale-vs-industrielle.html" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
-            Lire l'article <span class="material-symbols-outlined text-[18px] group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
-          </a>
-        </article>
-
-        <!-- Card 4: Pâtisserie Marocaine -->
-        <article class="blog-card group reveal" data-reveal>
-          <div class="blog-card-img aspect-[4/3] rounded-xl mb-5 bg-surface-container-high">
-            <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3vSL2R8zO5AXkbC8cTAd4Al4gx0KXnLOnuwN88plHxogKHVFqNQTdAwfs_ES5bOsUQKtKhKcRxQox0sTfjbBXvKJndxZ11ESIhvti67s7t-5QzyO4WD5_g2MfxcGUROr4yTD3xniH0DrRV1r3bfe-HBaUc1eer76XBBZkrs1_TvZmrDWvBzeuTyotXgGu6XOtLvsSsSA5zsYx-A3TAh9sLgQ78yZQpnf-fuB40vV8T24Q4k6HP8quZiIRBp5qBLvihxU8wKSImZi3"
-              alt="Plateau de pâtisseries marocaines : cornes de gazelle et baklavas sur plateau en argent ciselé"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            >
-          </div>
-          <div class="flex items-center gap-3 mb-3">
-            <span class="text-xs font-bold font-label text-secondary uppercase tracking-widest" data-i18n="cat_patisserie">Pâtisserie</span>
-            <span class="text-xs text-on-surface-variant font-body" data-i18n="read_time_6">6 min de lecture</span>
-          </div>
-          <h3 class="text-xl font-headline text-primary mb-3 leading-snug group-hover:text-secondary transition-colors italic" data-i18n="card4_title">
-            Pâtisserie Marocaine — Traditions et Innovations
-          </h3>
-          <p class="text-on-surface-variant font-body text-sm mb-4 line-clamp-2" data-i18n="card4_excerpt">
-            Le mariage subtil de l'amande, du miel et de la fleur d'oranger dans nos créations artisanales.
-          </p>
-          <a href="/blog/patisserie-marocaine-traditions-innovations.html" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
-            Lire l'article <span class="material-symbols-outlined text-[18px] group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
-          </a>
-        </article>
-
-        <!-- Card 5: Guide Cafés Marrakech -->
-        <article class="blog-card group reveal" data-reveal>
-          <div class="blog-card-img aspect-[4/3] rounded-xl mb-5 bg-surface-container-high">
-            <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxdXfe54MSMPS1clJwfriNXVZqiAzYnJcBV5M7_qCEhE070cqy1AFtznUQT1HtYOWfjscLQpL8dT0g_Mtg6NPJ8QPpFW0feQqnHs5Ti3roH2EjM67PunZ98fkiAK6FLI59YyJ1UBuTN05JfxyfRQP1WtzdwR3_XKJDHcQKvMs1S-Cdz4joVWVra1RinMc3TrtS8yOu1jPe4sr_O9mZ6eKWH0cLKYyiPDbnwi3r_sDudijtFITtGfuCKF1XArwfJ2IN_B3fN0iRUgfX"
-              alt="Latte art dans une tasse en céramique avec grains de café torréfiés"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            >
-          </div>
-          <div class="flex items-center gap-3 mb-3">
-            <span class="text-xs font-bold font-label text-secondary uppercase tracking-widest" data-i18n="cat_cafe">Café</span>
-            <span class="text-xs text-on-surface-variant font-body" data-i18n="read_time_5">5 min de lecture</span>
-          </div>
-          <h3 class="text-xl font-headline text-primary mb-3 leading-snug group-hover:text-secondary transition-colors italic" data-i18n="card5_title">
-            Guide des Meilleurs Cafés de Marrakech
-          </h3>
-          <p class="text-on-surface-variant font-body text-sm mb-4 line-clamp-2" data-i18n="card5_excerpt">
-            Des grains de spécialité aux torréfactions locales, explorez la scène caféinée de la ville rouge.
-          </p>
-          <a href="/blog/guide-meilleurs-cafes-marrakech.html" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
-            Lire l'article <span class="material-symbols-outlined text-[18px] group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
-          </a>
-        </article>
-
-        <!-- Card 6: Ramadan & Iftar -->
-        <article class="blog-card group reveal" data-reveal>
-          <div class="blog-card-img aspect-[4/3] rounded-xl mb-5 bg-surface-container-high">
-            <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5kO2vLfy0OzkwyvI8fUJMWDnEO_6goZyuihoU_MJEhulM_B9lO5sNzDcbgQraEYCJqNOQ8h6y5APa_gnfu0vAmhEIUDV9r3fJ_jc6_dkXr70ELB05AXKT8vvxbusSfPnacrW38FnlQVAjZNIE-tOBccHLePfPkt-YiftzTHmms6Brr1Ih7-D-RJPFIzMkY9bFV9wowVyggHn0s6aQuFgVZnvYldMk8tqHfpLJDro-hU-SkvaAZTUAIlsyKP_KFipISWAwPyspbbZJ"
-              alt="Table de l'Iftar avec lanterns, dattes, lait et harira pour le Ramadan à Marrakech"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            >
-          </div>
-          <div class="flex items-center gap-3 mb-3">
-            <span class="text-xs font-bold font-label text-secondary uppercase tracking-widest" data-i18n="cat_saisonnier">Saisonnier</span>
-            <span class="text-xs text-on-surface-variant font-body" data-i18n="read_time_5">5 min de lecture</span>
-          </div>
-          <h3 class="text-xl font-headline text-primary mb-3 leading-snug group-hover:text-secondary transition-colors italic" data-i18n="card6_title">
-            Menu Ramadan &amp; Iftar à Marrakech
-          </h3>
-          <p class="text-on-surface-variant font-body text-sm mb-4 line-clamp-2" data-i18n="card6_excerpt">
-            Célébrez le mois sacré avec nos buffets et menus spéciaux conçus pour le partage en famille.
-          </p>
-          <a href="/blog/menu-ramadan-iftar-marrakech.html" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
-            Lire l'article <span class="material-symbols-outlined text-[18px] group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
-          </a>
-        </article>
-
-        <!-- Card 7: Livraison École -->
-        <article class="blog-card group reveal" data-reveal>
-          <div class="blog-card-img aspect-[4/3] rounded-xl mb-5 bg-surface-container-high">
-            <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwo4MH4cOegsc-8AZ69u3FNaTPqgd7YqrMe73rTSHnf7cRIJz1LN3ITk247Xo5HqIzXx651ph0e7sMrQY94FMQItPNcDAJod81XcXO4MSgEJOODQHbm1kXl_H6e43BDz8Xu28fp3cwXL-Chcbakcyu47IUf7_8TfGP0P6PK2m1amNvtRK1aE8Tdo1h9ixm_BTgRZ7WkPqAVxD7ia2LxjO-WTd4xkqFu2_xtgl9yp80VC9XKiZMxrpOGljRvUVbtg5otcuHPtCSk9ks"
-              alt="Emballages de déjeuner scolaire avec sandwichs artisanaux et en-cas sains"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            >
-          </div>
-          <div class="flex items-center gap-3 mb-3">
-            <span class="text-xs font-bold font-label text-secondary uppercase tracking-widest" data-i18n="cat_services">Services</span>
-            <span class="text-xs text-on-surface-variant font-body" data-i18n="read_time_5">5 min de lecture</span>
-          </div>
-          <h3 class="text-xl font-headline text-primary mb-3 leading-snug group-hover:text-secondary transition-colors italic" data-i18n="card7_title">
-            Livraison Déjeuner École — Guide Parents
-          </h3>
-          <p class="text-on-surface-variant font-body text-sm mb-4 line-clamp-2" data-i18n="card7_excerpt">
-            Simplifiez votre routine matinale avec nos solutions de repas sains et équilibrés pour vos enfants.
-          </p>
-          <a href="/blog/livraison-dejeuner-ecole-guide-parents.html" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
-            Lire l'article <span class="material-symbols-outlined text-[18px] group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
-          </a>
-        </article>
-
-        <!-- Card 8: Anniversaire Restaurant -->
-        <article class="blog-card group reveal" data-reveal>
-          <div class="blog-card-img aspect-[4/3] rounded-xl mb-5 bg-surface-container-high">
-            <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_YqZ9lYpco36era9RmytWq3t8dvckof71rbLAjU8j3h3I50vEC2kG2o8X8MJzDGYh2htP-a8siUCAlgfBv3pMARvYaX29Rw19raF1cRiDApoZ4YIgLdaedlnyGLKv7mPi64cJOCmx36h9B8zpx3sqmrGg9TRXvHo9ndlslO6NyoyUqzEG7okT_dJeBqnIwRb7shhH3o8R9CNy2ZALVrqlX--i95MAA3u5Qwh4zIbZqcbgdt_YQw7wgsyEGhAAZmry9aniUTg8aAXy"
-              alt="Table d'anniversaire décorée avec bougies et fleurs dans un restaurant chic"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            >
-          </div>
-          <div class="flex items-center gap-3 mb-3">
-            <span class="text-xs font-bold font-label text-secondary uppercase tracking-widest" data-i18n="cat_evenements">Événements</span>
-            <span class="text-xs text-on-surface-variant font-body" data-i18n="read_time_5">5 min de lecture</span>
-          </div>
-          <h3 class="text-xl font-headline text-primary mb-3 leading-snug group-hover:text-secondary transition-colors italic" data-i18n="card8_title">
-            Anniversaire au Restaurant — Idées et Inspiration
-          </h3>
-          <p class="text-on-surface-variant font-body text-sm mb-4 line-clamp-2" data-i18n="card8_excerpt">
-            Comment organiser un événement privé exceptionnel avec nos gâteaux sur mesure et notre équipe dédiée.
-          </p>
-          <a href="/blog/anniversaire-restaurant-idees-inspiration.html" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
-            Lire l'article <span class="material-symbols-outlined text-[18px] group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
-          </a>
-        </article>
-
-        <!-- Card 9: Recettes Maison -->
-        <article class="blog-card group reveal" data-reveal>
-          <div class="blog-card-img aspect-[4/3] rounded-xl mb-5 bg-surface-container-high">
-            <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiHDHwvpEj2PJ54AzUwwTXWo3kvAlVPvdVKBdr0QfdTffyUBCJdV-IE6vIabX32vq6cdIQaYRGZHGGz49B2vaaQX5ax9VbSiHikoE5_92InEhvjDryuEeOsIqA-_KOtRk3RxChGx4FhA0aQ1Wb2LwgCnAe8u-Ku0LUSLfJAsmzaTGgrV4KVXNg-Yxce-KsbAvQKpFi786cSUswGjJ9X37y_X6KK8azxM9K39UMDWaQ4OCjP8FNQ_353-SVrqThOZQ_D3DcgCcNPpjv"
-              alt="Atelier de préparation de msemen et crêpes marocaines dans la cuisine lumineuse de Crusthy'lia"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            >
-          </div>
-          <div class="flex items-center gap-3 mb-3">
-            <span class="text-xs font-bold font-label text-secondary uppercase tracking-widest" data-i18n="cat_recettes">Recettes</span>
-            <span class="text-xs text-on-surface-variant font-body" data-i18n="read_time_6">6 min de lecture</span>
-          </div>
-          <h3 class="text-xl font-headline text-primary mb-3 leading-snug group-hover:text-secondary transition-colors italic" data-i18n="card9_title">
-            Nos Recettes Maison — Msemen, Baghrir et Crêpes
-          </h3>
-          <p class="text-on-surface-variant font-body text-sm mb-4 line-clamp-2" data-i18n="card9_excerpt">
-            Les secrets de nos crêpes marocaines faites maison, à reproduire chez vous pour un petit déjeuner authentique.
-          </p>
-          <a href="/blog/recettes-maison-msemen-baghrir-crepes.html" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
-            Lire l'article <span class="material-symbols-outlined text-[18px] group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
-          </a>
-        </article>
-
-        <!-- Card 10: Guide Marrakech Targa -->
-        <article class="blog-card group reveal" data-reveal>
-          <div class="blog-card-img aspect-[4/3] rounded-xl mb-5 bg-surface-container-high">
-            <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9GlFJ-8k-SbQ5mY8I7fScfCM6KqGRkDqjRz8JyZ0TSbXHTuG01Y87yorsVrDV0EmJqgDsWl5arxmTWOQrdB4YHlvvs6JQC6DXLCKX2yLPSE7IX_f3Ng6DdsqEJu_X0-kMA7Zevq_y7U2ZA8i3bngIsSc-FGluRe7xGQC4-LMB-IjR2F7u9Ry3Zezw2kqLt2EkiZfSieKt4r2YhVB6szFA4CT-21XZ5lqMFlDVF_ssPEa71lrVQ1fKkZ8P9YslyuFkzDgs_v8xV-Gu"
-              alt="Vue aérienne du quartier Targa à Marrakech avec ses commerces artisanaux et jardins"
-              class="w-full h-full object-cover"
-              loading="lazy"
-            >
-          </div>
-          <div class="flex items-center gap-3 mb-3">
-            <span class="text-xs font-bold font-label text-secondary uppercase tracking-widest" data-i18n="cat_guide">Guide Marrakech</span>
-            <span class="text-xs text-on-surface-variant font-body" data-i18n="read_time_6">6 min de lecture</span>
-          </div>
-          <h3 class="text-xl font-headline text-primary mb-3 leading-snug group-hover:text-secondary transition-colors italic" data-i18n="card10_title">
-            Où Manger à Targa — Le Guide Gourmand du Quartier
-          </h3>
-          <p class="text-on-surface-variant font-body text-sm mb-4 line-clamp-2" data-i18n="card10_excerpt">
-            Un regard local sur les meilleures adresses pour savourer une cuisine authentique dans le quartier résidentiel de Targa.
-          </p>
-          <a href="/blog/ou-manger-targa-guide-gourmand.html" class="text-secondary font-bold font-body text-sm inline-flex items-center gap-1 group/link" data-i18n="read_article">
-            Lire l'article <span class="material-symbols-outlined text-[18px] group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
-          </a>
-        </article>
-
-      </div>
+        </div>
     </section>
 
     <!-- ── NEWSLETTER ── -->
@@ -458,7 +247,7 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
         <!-- Brand -->
         <div>
-          <img src="/assets/images/logo-crusthylia.png" alt="Crusthy'lia" style="height:44px; object-fit:contain; filter:brightness(0) invert(1);" class="mb-5">
+          <img src="/assets/images/logo-crusthylia.webp" alt="Crusthy'lia" width="367" height="226" loading="lazy" decoding="async" style="width:auto; height:44px; object-fit:contain; filter:brightness(0) invert(1);" class="mb-5">
           <p class="text-white/60 font-body text-sm leading-relaxed mb-6" data-i18n="footer_tagline">
             Votre escale artisanale à Targa, Marrakech. Boulangerie, pâtisserie, café et restaurant unis par la passion du goût.
           </p>
@@ -466,7 +255,7 @@
             <a href="https://www.instagram.com/crusthylia/" target="_blank" rel="noopener noreferrer" class="text-white/60 hover:text-white transition-colors" aria-label="Instagram Crusthy'lia">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
             </a>
-            <a href="https://wa.me/message/NDWNBPJQV6GXE1" target="_blank" rel="noopener noreferrer" class="text-white/60 hover:text-white transition-colors" aria-label="WhatsApp Crusthy'lia">
+            <a href="https://wa.me/212764745159" target="_blank" rel="noopener noreferrer" class="text-white/60 hover:text-white transition-colors" aria-label="WhatsApp Crusthy'lia">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             </a>
           </div>
@@ -475,14 +264,15 @@
         <div>
           <h3 class="font-label uppercase tracking-widest text-xs font-bold text-white/40 mb-6" data-i18n="footer_nav_title">Navigation</h3>
           <ul class="space-y-3 list-none p-0 m-0">
-            <li><a href="/menu.html" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_menu">Menu</a></li>
-            <li><a href="/brunch.html" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_brunch">Brunch</a></li>
-            <li><a href="/about.html" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_about">Notre Histoire</a></li>
+            <li><a href="/menu" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_menu">Menu</a></li>
+            <li><a href="/brunch" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_brunch">Brunch</a></li>
+            <li><a href="/about" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_about">Notre Histoire</a></li>
             <li><a href="/blog/" class="text-white font-bold font-body text-sm" data-i18n="nav_blog">Blog</a></li>
-            <li><a href="/evenements.html" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_events">Événements</a></li>
-            <li><a href="/galerie.html" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_gallery">Galerie</a></li>
-            <li><a href="/faq.html" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_faq">FAQ</a></li>
-            <li><a href="/contact.html" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_contact">Contact</a></li>
+            <li><a href="/evenements" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_events">Événements</a></li>
+            <li><a href="/ramadan" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_ramadan">Ramadan</a></li>
+            <li><a href="/galerie" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_gallery">Galerie</a></li>
+            <li><a href="/faq" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_faq">FAQ</a></li>
+            <li><a href="/contact" class="text-white/60 hover:text-white transition-colors font-body text-sm" data-i18n="nav_contact">Contact</a></li>
           </ul>
         </div>
         <!-- Contact -->
@@ -490,7 +280,7 @@
           <h3 class="font-label uppercase tracking-widest text-xs font-bold text-white/40 mb-6" data-i18n="footer_contact_title">Nous trouver</h3>
           <address class="not-italic font-body text-sm text-white/60 space-y-2">
             <p data-i18n="footer_address">890 Lotissement Nakhil 2, Targa, Marrakech 40000</p>
-            <p><a href="https://wa.me/message/NDWNBPJQV6GXE1" class="hover:text-white transition-colors" data-i18n="footer_whatsapp">WhatsApp</a></p>
+            <p><a href="https://wa.me/212764745159" class="hover:text-white transition-colors" data-i18n="footer_whatsapp">WhatsApp</a></p>
             <p><a href="https://www.instagram.com/crusthylia/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">@crusthylia</a></p>
           </address>
         </div>
@@ -503,7 +293,7 @@
   </footer>
 
   <!-- WhatsApp Float -->
-  <a href="https://wa.me/message/NDWNBPJQV6GXE1" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contacter Crusthy'lia sur WhatsApp">
+  <a href="https://wa.me/212764745159" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contacter Crusthy'lia sur WhatsApp">
     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
     </svg>

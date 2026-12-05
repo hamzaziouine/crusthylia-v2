@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://crusthylia.com/homepage.html</loc><lastmod>2026-04-12</lastmod><priority>1.0</priority></url>
-  <url><loc>https://crusthylia.com/menu.html</loc><lastmod>2026-04-12</lastmod><priority>0.9</priority></url>
-  <url><loc>https://crusthylia.com/brunch.html</loc><lastmod>2026-04-12</lastmod><priority>0.9</priority></url>
-  <url><loc>https://crusthylia.com/about.html</loc><lastmod>2026-04-12</lastmod><priority>0.8</priority></url>
-  <url><loc>https://crusthylia.com/contact.html</loc><lastmod>2026-04-12</lastmod><priority>0.8</priority></url>
-  <url><loc>https://crusthylia.com/reservation.html</loc><lastmod>2026-04-12</lastmod><priority>0.8</priority></url>
-  <url><loc>https://crusthylia.com/livraison.html</loc><lastmod>2026-04-12</lastmod><priority>0.7</priority></url>
-  <url><loc>https://crusthylia.com/evenements.html</loc><lastmod>2026-04-12</lastmod><priority>0.7</priority></url>
-  <url><loc>https://crusthylia.com/galerie.html</loc><lastmod>2026-04-12</lastmod><priority>0.6</priority></url>
-  <url><loc>https://crusthylia.com/faq.html</loc><lastmod>2026-04-12</lastmod><priority>0.6</priority></url>
-  <url><loc>https://crusthylia.com/blog/index.html</loc><lastmod>2026-04-12</lastmod><priority>0.7</priority></url>
-  <url><loc>https://crusthylia.com/blog/meilleurs-brunchs-marrakech-2026.html</loc><lastmod>2026-04-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://crusthylia.com/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
+  <url><loc>https://crusthylia.com/menu</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://crusthylia.com/brunch</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://crusthylia.com/ramadan</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://crusthylia.com/reservation</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://crusthylia.com/contact</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://crusthylia.com/about</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://crusthylia.com/livraison</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://crusthylia.com/evenements</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://crusthylia.com/galerie</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://crusthylia.com/faq</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://crusthylia.com/blog/</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://crusthylia.com/blog/meilleurs-brunchs-marrakech-2026</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
 </urlset>

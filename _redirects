@@ -1,4 +1,7 @@
 # Cloudflare Pages redirects (port of vercel.json "rewrites")
+# Canonical homepage URL is "/". The homepage file is homepage.html, which Pages
+# serves extensionless at "/homepage"; that duplicate is 301-redirected to "/".
+/homepage  /  301
 # 200 = rewrite: the URL stays "/" but the homepage content is served.
 # Target is extensionless on purpose: Pages 308-redirects "/x.html" to "/x",
 # so rewriting to "/homepage.html" would bounce "/" to "/homepage".
